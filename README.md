@@ -159,7 +159,7 @@ This project is licensed under the MIT License.
 
 **Anam Sindagi**
 
-* GitHub:
+* GitHub:https://github.com/AnamSindagi/scholarship_project
 * LinkedIn: www.linkedin.com/in/anam-sindagi-4b03523b0
 
 ---
